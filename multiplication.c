@@ -2,14 +2,14 @@
 
 int main()
  {
-    double num1, num2, product;
+    double n1, n2, product;
 
     // Ask the user to enter two numbers
     printf("Enter two numbers: ");
-    scanf("%lf %lf", &num1, &num2);  
+    scanf("%lf %lf", &n1, &n2);  
  
     // Calculate the product
-    product = num1 * num2;
+    product = n1 * n2;
 
     // Display the result
     printf("Product = %.2lf\n", product);
